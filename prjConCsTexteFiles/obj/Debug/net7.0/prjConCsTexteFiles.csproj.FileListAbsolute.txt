@@ -1,0 +1,15 @@
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/bin/Debug/net7.0/prjConCsTexteFiles
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/bin/Debug/net7.0/prjConCsTexteFiles.deps.json
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/bin/Debug/net7.0/prjConCsTexteFiles.runtimeconfig.json
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/bin/Debug/net7.0/prjConCsTexteFiles.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/bin/Debug/net7.0/prjConCsTexteFiles.pdb
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.csproj.AssemblyReference.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.AssemblyInfoInputs.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.AssemblyInfo.cs
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.csproj.CoreCompileInputs.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/refint/prjConCsTexteFiles.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.pdb
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/prjConCsTexteFiles.genruntimeconfig.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsTexteFiles/prjConCsTexteFiles/obj/Debug/net7.0/ref/prjConCsTexteFiles.dll
